@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.5.0"
+  version: "4.6.0"
 
 package:
   name: propelauth_py
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/propelauth-py/propelauth_py-${{ version }}.tar.gz
-  sha256: 454c37e5e8ede6075b6717c6b7eeb379516fcdd409d5354397012f92768d7607
+  sha256: c02ba0e13f9a64b29e7ff491b9bdd691105d4dbb08ad8e4392eb98eb095e021d
 
 build:
   number: 0
